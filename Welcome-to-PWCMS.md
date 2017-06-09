@@ -5,3 +5,4 @@ During development, I'm gonna try to have the most genereic code as I can to use
 
 If you want to help me or advise me about some things for this project, then you're welcome !
 If you want to contact me, email me at quentin.lebian@pilotaweb.fr
+PS: the project name is note official but only to differency CMS based on my own framework or from CodeIgniter...
